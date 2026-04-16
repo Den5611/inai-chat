@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "818556389848",
+    "project_id": "inai-chat-1c996",
+    "storage_bucket": "inai-chat-1c996.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:818556389848:android:3eeb1c8d4d4f488c880aad",
+        "android_client_info": {
+          "package_name": "com.example.inai_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZ96KVh61WFvlwan1LGX2d8n-ijCyRy9Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
